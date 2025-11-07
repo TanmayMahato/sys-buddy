@@ -24,12 +24,19 @@ A **menu-driven interface** using `whiptail` makes the tool easy to use for begi
 
 ---
 ## Screenshots
+
 ![Main Menu](<main_menu.png>)
+
 *Fig 1: The Main Menu.*
+
 ![System Maintenance](update.png)
+
 *Fig 2: System Maintenance Completion*
+
 ![Log Report](<log_report.png>)
+
 *Fig 3: Log File After Log Monitoring*
+
 ---
 ## ⚙️ Configuration (`.env`)
 
