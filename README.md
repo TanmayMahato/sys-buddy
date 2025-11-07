@@ -2,7 +2,7 @@
 
 
 
-## 📝 Overview
+## Overview
 
 This project is a **System Maintenance Suite** developed using **Bash shell scripting**.  
 It automates essential system administration tasks such as creating backups, updating the system, and monitoring log files for errors or warnings.
@@ -12,7 +12,7 @@ A **menu-driven interface** using `whiptail` makes the tool easy to use for begi
 
 ---
 
-## 📂 Project File Structure
+## Project File Structure
 
 | File | Purpose |
 |------|---------|
@@ -23,7 +23,14 @@ A **menu-driven interface** using `whiptail` makes the tool easy to use for begi
 | `.env` | Central configuration file used by all scripts. |
 
 ---
-
+## Screenshots
+![Main Menu](<main_menu.png>)
+*Fig 1: The Main Menu.*
+![System Maintenance](update.png)
+*Fig 2: System Maintenance Completion*
+![Log Report](<log_report.png>)
+*Fig 3: Log File After Log Monitoring*
+---
 ## ⚙️ Configuration (`.env`)
 
 The `.env` file allows customization of script behavior:
@@ -49,7 +56,7 @@ BACKUP_STORAGE="/backups"
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### 1. Give execute permission to all scripts:
 ```bash
@@ -73,6 +80,4 @@ Edit Configuration
 
 Exit
 ```
-![Log Report](<log_report.png>)
-*A single track trail outside of Albuquerque, New Mexico.*
-![Main Menu](<main_menu.png>)
+
